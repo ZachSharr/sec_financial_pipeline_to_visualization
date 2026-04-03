@@ -1,0 +1,13 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pipeline error log
+Data Ingestion and Transform/processed_data/pipeline_errors.log
+
+# Generated ticker map — rebuilt automatically by the pipeline
+Data Ingestion and Transform/ticker_to_cik.json
+
+# Power BI files — can be large and contain embedded data
+*.pbix
